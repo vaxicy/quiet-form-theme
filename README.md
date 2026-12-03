@@ -1,117 +1,156 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/vaxicy/space-slate-theme/master/assets/icon.png" width="128" alt="Space Slate Theme logo">
-</p>
+﻿<div align="center">
 
-<h1 align="center">Space Slate Theme</h1>
+<img src="assets/icon.png" alt="Quiet Form Theme logo — three stacked stone forms" width="160">
 
-<p align="center">
-  A calm slate gray theme for Visual Studio Code, with a lavender tinted light variant and a deep indigo dark variant.
-</p>
+# Quiet Form Theme
 
-<p align="center">
-  <a href="https://marketplace.visualstudio.com/items?itemName=lilinhuang.space-slate-theme">
-    <img src="https://img.shields.io/badge/VS%20Code-Theme-6C6C6C?logo=visual-studio-code" alt="VS Code Theme">
-  </a>
-  <a href="https://github.com/vaxicy/space-slate-theme/blob/master/LICENSE">
-    <img src="https://img.shields.io/badge/license-MIT-lightgrey" alt="License: MIT">
-  </a>
-</p>
+**A calm stone-neutral VS Code theme in three cuts — Light, Mid and Dark.**
 
-## Previews
+[![Version](https://img.shields.io/badge/version-1.0.0-81786D?style=flat-square)](https://github.com/vaxicy/quiet-form-theme)
+[![VS Code](https://img.shields.io/badge/VS%20Code-%5E1.80.0-C2C2C2?style=flat-square&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
+[![Variants](https://img.shields.io/badge/variants-3-6C6C6C?style=flat-square)](#three-cuts)
+[![License](https://img.shields.io/badge/license-MIT-D1C5B3?style=flat-square)](LICENSE)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square)](https://code.visualstudio.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-vaxicy%2Fquiet--form--theme-171522?style=flat-square&logo=github)](https://github.com/vaxicy/quiet-form-theme)
 
-<p align="center">
-  <img src="store-assets/screenshots/en/screenshot-light.png" alt="Space Slate Theme Light preview" width="600">
-  <img src="store-assets/screenshots/en/screenshot-dark.png" alt="Space Slate Theme Dark preview" width="600">
-</p>
+[English](#-english) · [简体中文](#-简体中文)
 
-Left is the light variant, right is the dark variant. Both were captured from a
-real Visual Studio Code window with the extension installed, on the same
-JavaScript file and the same layout.
+</div>
 
-## Introduction
+---
 
-Space Slate Theme is a quiet, low saturation color theme for Visual Studio
-Code. It is built around the idea of a dark, dusty slate surface floating in a
-muted space: neutral slate accents, a lavender tinted light canvas, and a deep
-indigo dark canvas, so neither variant fights for attention with your code.
+## 🇬🇧 English
 
-The extension ships two selectable variants from one visual family:
+**Quiet Form Theme** is a low-saturation stone family for Visual Studio Code. Three
+cuts share the same quiet geometry — warm paper, a muted mid stone, and charcoal — so
+you can move between daylight and night without changing how your code reads.
 
-- **Space Slate Theme Light** — a lavender canvas (`#F0EEFC`) with near black text and slate accents.
-- **Space Slate Theme Dark** — a deep indigo canvas (`#171522`) with off white text and light slate accents.
+<a id="three-cuts"></a>
 
-## Palette
+### Three cuts
 
-| Role | Light | Dark | Name |
-| --- | --- | --- | --- |
-| Editor canvas | `#F0EEFC` | `#171522` | slate base |
-| Side bar | `#E4E2EF` | `#292733` | slate layer |
-| Title bar | `#DAD9E5` | `#35333E` | slate edge |
-| Selection | `#CBCAD4` | `#47454F` | muted slate |
-| Accent | `#6C6C6C` | `#C2C2C2` | slate accent |
-| Foreground | `#26252D` | `#F6F6F6` | ink / off white |
+| Cut | Editor | Side bar | Status bar | Feel |
+|---|---|---|---|---|
+| **Light** | warm paper `#F1EBE1` | sand `#D1C5B3` | stone `#D1C5B3` | soft daylight |
+| **Mid** | mid stone `#D8D2C7` | grey stone `#C7BFB2` | taupe `#8A8175` | muted afternoon |
+| **Dark** | charcoal `#171522` | slate `#292733` | slate `#292733` | quiet night |
 
-## Syntax
+### Screenshots
 
-Comments stay quiet and italic (`#7B7984` / `#949396`), keywords and tags keep
-the calm slate accent, strings use a muted sage (`#8C974E` / `#B3BF7A`), numbers
-a warm amber (`#896525` / `#DFC088`), types and classes a dusty rose (`#AC6C88` /
-`#D393AF`), and functions a soft teal (`#60959B` / `#87BBC2`). Semantic
-highlighting is enabled, so TypeScript, JavaScript and Python pick up accurate
-class, interface, enum, function, method, parameter, property and variable
-colors on top of the TextMate rules.
+Every screenshot is a real VS Code window running the shipped theme on the same demo project.
 
-Every accent is intentionally desaturated: the theme stays readable for long
-sessions without the usual neon syntax rainbow.
+#### Light
+![Quiet Form Theme Light](store-assets/screenshots/en/screenshot-light.png)
 
-## Installation
+#### Mid
+![Quiet Form Theme Mid](store-assets/screenshots/en/screenshot-mid.png)
 
-1. Open the Extensions view (`Ctrl+Shift+X` / `Cmd+Shift+X`).
-2. Search for `Space Slate Theme`.
-3. Click **Install**.
+#### Dark
+![Quiet Form Theme Dark](store-assets/screenshots/en/screenshot-dark.png)
 
-Or install from the command line:
+### Install
 
-```
-code --install-extension lilinhuang.space-slate-theme
+1. Open **Extensions** in VS Code (`Ctrl+Shift+X` / `Cmd+Shift+X`).
+2. Search **Quiet Form Theme** and click **Install**.
+3. `Ctrl+K Ctrl+T` → pick **Quiet Form Theme Light / Mid / Dark**.
+
+Or install from a VSIX:
+
+```bash
+code --install-extension quiet-form-theme-1.0.0.vsix
 ```
 
-## Usage
+### Set it in settings.json
 
-1. Open the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`).
-2. Run **Preferences: Color Theme** (or `Ctrl+K Ctrl+T`).
-3. Pick **Space Slate Theme Light** or **Space Slate Theme Dark**.
+```jsonc
+{
+  "workbench.colorTheme": "Quiet Form Theme Mid",
 
-## Notes
-
-- Both variants theme the whole workbench, not only the editor: activity bar,
-  side bar, tabs, panels, terminal, command list, quick input, widgets, badges,
-  inputs, notifications, diffs and Git decorations.
-- A matching 16 color ANSI palette keeps the integrated terminal in the same
-  slate family.
-- The README previews are real VS Code window captures taken with the extension
-  installed, so what you see is what the theme renders.
-
-## Development
-
-Open this folder in VS Code and press **F5** to launch an Extension Development
-Host with the theme applied.
-
-To regenerate the README previews, with VS Code installed:
-
-```
-python3 scripts/capture-real-screenshots.py
+  // optional: move one surface while keeping the cut
+  "workbench.colorCustomizations": {
+    "statusBar.background": "#8A8175"
+  }
+}
 ```
 
-The script builds a throwaway VS Code profile, installs this theme into it,
-opens the sample project under `scripts/demo-project` and captures the window
-for both variants into `store-assets/screenshots/en/`.
+### What's tuned
 
-## Feedback
+- **110 hand-placed UI colours** per cut, covering the activity bar, side bar, tabs, panels,
+  terminal, widgets, inputs, notifications, diffs and Git decorations.
+- **Three real cuts.** Light is warm paper, Mid is a distinct muted stone (not a renamed copy
+  of Light), and Dark is charcoal with light slate accents.
+- **Quiet syntax.** Comments are italic and low-contrast; strings use muted sage, numbers warm
+  amber, types/class names dusty rose, and functions a soft teal. Semantic highlighting is on.
+- A matching 16-colour ANSI palette keeps the integrated terminal in the same stone family.
 
-Suggestions and issues are welcome — please open an issue or pull request on
-the project repository.
+The complete colour tables live in [`themes/`](themes/).
+
+---
+
+## 🇨🇳 简体中文
+
+**Quiet Form Theme** 是一套低饱和的石头中性色 VS Code 主题。三个切面共用同一套安静的几何感——
+暖纸、灰石、炭黑——从白天切到夜晚，代码的阅读节奏不变。
+
+### 三个切面
+
+| 切面 | 编辑区 | 侧栏 | 状态栏 | 感觉 |
+|---|---|---|---|---|
+| **Light** | 暖纸 `#F1EBE1` | 沙石 `#D1C5B3` | 石 `#D1C5B3` | 柔和白昼 |
+| **Mid** | 中石 `#D8D2C7` | 灰石 `#C7BFB2` | 灰褐 `#8A8175` | 朦胧午后 |
+| **Dark** | 炭黑 `#171522` | 石板 `#292733` | 石板 `#292733` | 安静夜晚 |
+
+### 截图
+
+以下每张都是加载了对应变体的真实 VS Code 窗口，使用同一个 demo 工程。
+
+#### Light
+![Quiet Form Theme Light](store-assets/screenshots/en/screenshot-light.png)
+
+#### Mid
+![Quiet Form Theme Mid](store-assets/screenshots/en/screenshot-mid.png)
+
+#### Dark
+![Quiet Form Theme Dark](store-assets/screenshots/en/screenshot-dark.png)
+
+### 安装
+
+1. 在 VS Code 中打开 **扩展**（`Ctrl+Shift+X` / `Cmd+Shift+X`）。
+2. 搜索 **Quiet Form Theme** 并点击 **安装**。
+3. `Ctrl+K Ctrl+T` → 选择 **Quiet Form Theme Light / Mid / Dark**。
+
+或使用 VSIX 安装：
+
+```bash
+code --install-extension quiet-form-theme-1.0.0.vsix
+```
+
+### 在 settings.json 中指定
+
+```jsonc
+{
+  "workbench.colorTheme": "Quiet Form Theme Mid",
+
+  // 可选：只微调一处，保留切面
+  "workbench.colorCustomizations": {
+    "statusBar.background": "#8A8175"
+  }
+}
+```
+
+### 调校细节
+
+- 每个切面 **110 个手工设定的 UI 颜色**，覆盖活动栏、侧栏、标签、面板、终端、控件、
+  输入框、通知、diff 与 Git 标记。
+- **三个真实切面**：Light 是暖纸，Mid 是独立的灰石切面（不是改名的 Light），Dark 是炭黑配浅石板色。
+- **安静的语法配色**：注释斜体低对比，字符串灰绿、数字暖琥珀、类型/类玫瑰灰、函数柔青；
+  语义高亮已开启。
+- 配套 16 色 ANSI 调色板，让集成终端也保持同一套石头感。
+
+完整配色表见 [`themes/`](themes/)。
+
+---
 
 ## License
 
-MIT — see [LICENSE](https://github.com/vaxicy/space-slate-theme/blob/master/LICENSE).
+MIT — see [LICENSE](LICENSE).

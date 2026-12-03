@@ -1,7 +1,7 @@
 {
-  "name": "space-slate-theme",
-  "displayName": "Space Slate Theme",
-  "description": "A calm slate gray VS Code theme with a lavender-tinted light variant and a deep indigo dark variant.",
+  "name": "quiet-form-theme",
+  "displayName": "Quiet Form Theme",
+  "description": "A calm stone-neutral VS Code theme in three cuts: warm stone Light, muted stone Mid and charcoal Dark.",
   "version": "1.0.0",
   "publisher": "lilinhuang",
   "engines": {
@@ -32,20 +32,26 @@
   "contributes": {
     "themes": [
       {
-        "label": "Space Slate Theme Light",
+        "label": "Quiet Form Theme Light",
         "uiTheme": "vs",
-        "path": "./themes/space-slate-theme-light-color-theme.json"
+        "path": "./themes/quiet-form-theme-light-color-theme.json"
       },
       {
-        "label": "Space Slate Theme Dark",
+        "label": "Quiet Form Theme Mid",
+        "uiTheme": "vs",
+        "path": "./themes/quiet-form-theme-mid-color-theme.json"
+      },
+      {
+        "label": "Quiet Form Theme Dark",
         "uiTheme": "vs-dark",
-        "path": "./themes/space-slate-theme-dark-color-theme.json"
+        "path": "./themes/quiet-form-theme-dark-color-theme.json"
       }
     ]
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/vaxicy/space-slate-theme"
+    "url": "https://github.com/vaxicy/quiet-form-theme"
   },
   "license": "MIT"
 }
+

@@ -1,5 +1,5 @@
 {
-  "name": "Space Slate Theme Dark",
+  "name": "Quiet Form Theme Dark",
   "type": "dark",
   "colors": {
     "foreground": "#F6F6F6",
@@ -25,7 +25,7 @@
     "tab.activeForeground": "#F6F6F6",
     "tab.activeBorderTop": "#C2C2C2",
     "tab.inactiveBackground": "#35333E",
-    "tab.inactiveForeground": "#FFFFFF",
+    "tab.inactiveForeground": "#FFFDF8",
     "tab.border": "#33313D",
     "editorGroupHeader.tabsBackground": "#35333E",
     "list.activeSelectionBackground": "#47454F",
@@ -208,3 +208,5 @@
     }
   ]
 }
+
+

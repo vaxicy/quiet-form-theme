@@ -1,34 +1,32 @@
-// Space Slate Theme - palette helpers used for the store preview
+﻿// Quiet Form Theme — low-contrast stone palette helpers
 import { readFile } from 'node:fs/promises';
 
 const SURFACES = {
-  canvas: '#F0EEFC',
-  sidebar: '#E4E2EF',
-  selection: '#CBCAD4',
+  light: '#F1EBE1',
+  mid: '#D8D2C7',
+  dark: '#171522',
+  accent: '#81786D',
 };
 
-export class Palette {
-  constructor(seed = 'slate') {
+export class QuietForm {
+  constructor(seed = 'stone') {
     this.seed = seed;
-    this.rings = ['inner', 'middle', 'outer'];
+    this.forms = ['light', 'mid', 'dark'];
   }
 
-  /** Blend two hex colors into one calm, low contrast tone. */
   mix(from, to, ratio = 0.5) {
     const parse = (hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
     const [a, b] = [parse(from), parse(to)];
-    const blend = a.map((v, i) => Math.round(v + (b[i] - v) * ratio));
-    return '#' + blend.map((v) => v.toString(16).padStart(2, '0')).join('');
+    const blended = a.map((v, i) => Math.round(v + (b[i] - v) * ratio));
+    return '#' + blended.map((v) => v.toString(16).padStart(2, '0')).join('');
   }
 
   async describe(file) {
     const source = await readFile(file, 'utf8');
-    const surfaces = Object.entries(SURFACES)
-      .filter(([, hex]) => hex.length === 7)
-      .map(([name, hex]) => `${name} -> ${hex.toUpperCase()}`);
-    return { file, bytes: source.length, surfaces };
+    return { file, bytes: source.length, forms: this.forms,
+             tone: this.mix(SURFACES.light, SURFACES.dark) };
   }
 }
 
-const palette = new Palette('space-slate');
-console.log(await palette.describe('palette.json'));
+const form = new QuietForm();
+console.log(await form.describe('palette.json'));

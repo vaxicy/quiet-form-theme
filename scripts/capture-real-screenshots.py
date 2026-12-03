@@ -1,5 +1,5 @@
-# -*- coding: utf-8 -*-
-"""Capture real VS Code windows running the Space Slate theme.
+﻿# -*- coding: utf-8 -*-
+"""Capture real VS Code windows running the Quiet Form theme.
 
 For every variant (light / dark) the script:
   1. builds an isolated VS Code profile (own --user-data-dir / --extensions-dir),
@@ -10,11 +10,11 @@ For every variant (light / dark) the script:
      (falling back to a screen grab when the GPU returns an empty frame),
   6. closes the window and cleans the temporary profile.
 
-Output: store-assets/screenshots/en/screenshot-{light,dark}.png
+Output: store-assets/screenshots/en/screenshot-{light,mid,dark}.png
 Everything runs from Python with Unicode paths, so no shell encoding issues.
 
 Usage:
-    python3 scripts/capture-real-screenshots.py            # both variants
+    python3 scripts/capture-real-screenshots.py            # all three variants
     python3 scripts/capture-real-screenshots.py light      # one variant
 """
 
@@ -40,14 +40,11 @@ WIDTH, HEIGHT = 1440, 900
 # crop a few extra physical pixels so no dark outline survives the downscale.
 EXTRA_CROP = 3
 PUBLISHER = "lilinhuang"
-NAME = "space-slate-theme"
+NAME = "quiet-form-theme"
 VERSION = "1.0.0"
-WORK_NAME = "space-slate-demo"   # demo folder name doubles as the window marker
+WORK_NAME = "quiet-form-demo"   # demo folder name doubles as the window marker
 
-VARIANTS = [
-    ("light", "Space Slate Theme Light"),
-    ("dark", "Space Slate Theme Dark"),
-]
+VARIANTS = [("light", "Quiet Form Theme Light"), ("mid", "Quiet Form Theme Mid"), ("dark", "Quiet Form Theme Dark")]
 
 user32 = ctypes.WinDLL("user32", use_last_error=True)
 gdi32 = ctypes.WinDLL("gdi32", use_last_error=True)
@@ -391,3 +388,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
