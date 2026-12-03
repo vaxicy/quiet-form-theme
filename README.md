@@ -89,12 +89,12 @@ The complete colour tables live in [`themes/`](themes/).
 
 ## 🇨🇳 简体中文
 
-**Quiet Form Theme** 是一套低饱和的石头中性色 VS Code 主题。三个切面共用同一套安静的几何感——
+**Quiet Form Theme** 是一套低饱和的石头中性色 VS Code 主题。三个变体共用同一套安静的几何感——
 暖纸、灰石、炭黑——从白天切到夜晚，代码的阅读节奏不变。
 
-### 三个切面
+### 三个变体
 
-| 切面 | 编辑区 | 侧栏 | 状态栏 | 感觉 |
+| 变体 | 编辑区 | 侧栏 | 状态栏 | 感觉 |
 |---|---|---|---|---|
 | **Light** | 暖纸 `#F1EBE1` | 沙石 `#D1C5B3` | 石 `#D1C5B3` | 柔和白昼 |
 | **Mid** | 中石 `#D8D2C7` | 灰石 `#C7BFB2` | 灰褐 `#8A8175` | 朦胧午后 |
@@ -131,7 +131,7 @@ code --install-extension quiet-form-theme-1.0.0.vsix
 {
   "workbench.colorTheme": "Quiet Form Theme Mid",
 
-  // 可选：只微调一处，保留切面
+  // 可选：只微调一处，保留变体
   "workbench.colorCustomizations": {
     "statusBar.background": "#8A8175"
   }
@@ -140,9 +140,9 @@ code --install-extension quiet-form-theme-1.0.0.vsix
 
 ### 调校细节
 
-- 每个切面 **110 个手工设定的 UI 颜色**，覆盖活动栏、侧栏、标签、面板、终端、控件、
+- 每个变体 **110 个手工设定的 UI 颜色**，覆盖活动栏、侧栏、标签、面板、终端、控件、
   输入框、通知、diff 与 Git 标记。
-- **三个真实切面**：Light 是暖纸，Mid 是独立的灰石切面（不是改名的 Light），Dark 是炭黑配浅石板色。
+- **三个真实变体**：Light 是暖纸，Mid 是独立的灰石变体（不是改名的 Light），Dark 是炭黑配浅石板色。
 - **安静的语法配色**：注释斜体低对比，字符串灰绿、数字暖琥珀、类型/类玫瑰灰、函数柔青；
   语义高亮已开启。
 - 配套 16 色 ANSI 调色板，让集成终端也保持同一套石头感。
